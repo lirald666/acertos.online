@@ -1,0 +1,13 @@
+{
+  "name": "ACERTOS CLUB",
+  "version": "1.0.0",
+  "description": "Recursos legíveis por agentes do site da ACERTOS CLUB (superacertos.bet).",
+  "endpoint": "https://superacertos.bet/llms.txt",
+  "capabilities": { "resources": { "listChanged": false } },
+  "resources": [
+    { "uri": "https://superacertos.bet/llms.txt", "name": "llms.txt", "mimeType": "text/plain" },
+    { "uri": "https://superacertos.bet/sitemap.xml", "name": "sitemap.xml", "mimeType": "application/xml" },
+    { "uri": "https://superacertos.bet/index.md", "name": "index.md", "mimeType": "text/markdown" }
+  ],
+  "tools": []
+}
