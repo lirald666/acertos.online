@@ -1,0 +1,17 @@
+# ACERTOS CLUB
+
+> Site da ACERTOS CLUB em superacertos.bet: resultados atualizados do jogo do bicho, loterias populares e apostas esportivas, com pagamento via Pix imediato e suporte 24h por e-mail.
+
+## Páginas
+
+- [Início](https://superacertos.bet/): resultados do jogo do bicho, loterias e palpites esportivos.
+- [Sobre](https://superacertos.bet/about.html): o que é a ACERTOS CLUB.
+- [Contato](https://superacertos.bet/contact.html): como falar com o suporte.
+- [Termos de Uso](https://superacertos.bet/terms.html): condições de uso e jogo responsável (18+).
+- [Privacidade](https://superacertos.bet/privacy.html): política de privacidade e LGPD.
+- [Mapa do site](https://superacertos.bet/sitemap.xml)
+- [Versão em Markdown](https://superacertos.bet/index.md)
+
+## Contato
+
+- E-mail: acertosbet@gmail.com
